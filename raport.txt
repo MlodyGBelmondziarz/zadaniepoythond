@@ -1,0 +1,9 @@
+Raport pogodowy
+2025-11-15 14:34:36.149203
+
+Miasto: gdansk, Temperatura: 23°C, Warunki: Deszczowo
+
+Analiza:
+Średnia temperatura: 23.00°C
+Najwyższa temperatura: 23°C, gdansk
+Najniższa temperatura: 23°C, gdansk
